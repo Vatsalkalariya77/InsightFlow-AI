@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Testing and coverage
+coverage/
+.pytest_cache/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
